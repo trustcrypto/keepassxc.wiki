@@ -30,12 +30,12 @@ brew install qt5 libgcrypt argon2 libyubikey ykpers qrencode libsodium wget
 #### For [OnlyKey](https://onlykey.io) and Yubikey support:
 
 ```
-$ wget https://github.com/trustcrypto/yubikey-personalization/releases/download/v1.19.1/ykpers-1.19.1.tar.gz
-$ tar xf ykpers-1.19.1.tar.gz
-$ cd ykpers-1.19.1
-$ autoreconf --install
-$ ./configure
-$ make check install
+wget https://github.com/trustcrypto/yubikey-personalization/releases/download/v1.19.1/ykpers-1.19.1.tar.gz
+tar xf ykpers-1.19.1.tar.gz
+cd ykpers-1.19.1
+autoreconf --install
+./configure
+make check install
 ```
 
 ### Update your environment regularly
